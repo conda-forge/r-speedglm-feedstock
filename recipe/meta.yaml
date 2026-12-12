@@ -3,7 +3,7 @@
 
 package:
   name: r-speedglm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f8663677c10ff324c5639402060ddd2b1a1e917445cb0f8f84e146b85e82bb4b
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
